@@ -5,7 +5,7 @@ from datetime import datetime
 import time
 
 # API-Zugang
-api_key = os.environ["6a6c4c1708a3f050103ddfa4402f1dd5"]
+api_key = os.environ["METAL_API_KEY"]
 endpoint = f"https://api.metalpriceapi.com/v1/latest?api_key={api_key}&base=USD&symbols=XAU"
 
 # API abfragen
